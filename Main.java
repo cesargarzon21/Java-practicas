@@ -1,4 +1,4 @@
 public static void main(String[] args) {
   // Desarrollo del modulo de inventario 
-  System.out.println("reembolsos");
+  System.out.println("Sistema de inventario actualizado por A");
 }
